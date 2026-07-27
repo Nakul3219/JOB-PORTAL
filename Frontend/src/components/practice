@@ -1,0 +1,12 @@
+import { useState } from "react"
+
+const signup()=>{
+    const [input,setInput]=useState({
+        "fullname":""
+        .at.apply. 
+        ...
+    })
+}
+const eventhandler=(e)=>{
+    setInput[...input,{e.a}]
+}
